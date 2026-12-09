@@ -1,4 +1,8 @@
-### Hi, I'm Guilherme
+<p align="center">
+  <img src="assets/header.svg" alt="Guilherme RIZZO" width="100%">
+</p>
+
+### Hi, I'm Guilherme Rizzo
 
 I'm a First Lieutenant in the Brazilian Army, working as a unit treasurer in Rio de Janeiro, and I'm studying Software Engineering at Estácio. Most of what I build starts as a problem I hit at work, usually paperwork in public procurement and payments. I write Java for school and Python and TypeScript for everything else. I use AI coding tools every day, and a person checks whatever they produce before it leaves the machine.
 
