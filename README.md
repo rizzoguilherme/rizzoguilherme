@@ -8,10 +8,10 @@ From 2022 to 2025 I ran procurement and contracts for my unit, around 100 public
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [cphix](https://github.com/rizzoguilherme/cphix) | Telegram and WhatsApp bot that splits a group bill and holds the money in a Solana escrow until everyone pays. Built at WoHackathon. | TypeScript, Solana devnet, Baileys |
-| [classificador-mensagens-ia](https://github.com/rizzoguilherme/classificador-mensagens-ia) | API that sorts customer messages by category, priority and team, sends doubtful or prompt-injection cases to manual review, and hands the rest to an n8n flow. | Python, FastAPI, Pydantic, n8n, Docker |
-| [medidor_de_sentimento_nfl](https://github.com/rizzoguilherme/medidor_de_sentimento_nfl) | Rates fan sentiment per NFL player from play descriptions and compares it with on-field stats. Estácio + AWS + NFL hackathon. | Python, Amazon Bedrock |
-| [CadastroNotas](https://github.com/rizzoguilherme/CadastroNotas), [BattleOfWizards](https://github.com/rizzoguilherme/BattleOfWizards) | Small Java console programs from my OOP classes. | Java |
+| [SIAFI Automation Hub](https://github.com/rizzoguilherme/siafi-automation-hub) | Desktop app that fills invoice settlements and tax payments in the federal finance system in about 30 seconds and stops so a person can check and submit. | Java, JavaFX, Playwright |
+| [Chargar](https://github.com/rizzoguilherme/chargar) | Personal AI assistant on my own GPU, over Telegram, that asks before it writes anything. | Python, local LLM, MCP, ESP32 |
+| [CPhix](https://github.com/rizzoguilherme/cphix) | Telegram and WhatsApp bot that splits a group bill and holds the money in a Solana escrow until everyone pays. Built at WoHackathon. | TypeScript, Solana devnet, Baileys |
+| [Medidor de Sentimento NFL](https://github.com/rizzoguilherme/medidor_de_sentimento_nfl) | Rates fan sentiment per NFL player from play descriptions and compares it with on-field stats. Estácio + AWS + NFL hackathon. | Python, Amazon Bedrock |
 
 ### What I'm working on
 
